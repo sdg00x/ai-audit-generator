@@ -1,0 +1,171 @@
+{
+  "signals": {
+    "url": "http://www.northside-plumbing.example",
+    "business_name": "Northside Plumbing & Heating",
+    "industry": "trades",
+    "title": "Northside Plumbing & Heating | Boiler Repair, Installation and Emergency Plumbers in North London since 1998",
+    "description": "",
+    "h1": [
+      "Welcome to Northside Plumbing & Heating",
+      "Gas Safe registered engineers"
+    ],
+    "https": false,
+    "mobile_ready": false,
+    "phones": [
+      "020 7946 0321",
+      "07700 900456"
+    ],
+    "emails": [],
+    "has_form": true,
+    "form_fields": 9,
+    "booking": [],
+    "chat": [],
+    "whatsapp": false,
+    "reviews": [],
+    "tracking": [],
+    "socials": [
+      "Facebook"
+    ],
+    "ctas": [
+      "Contact Us"
+    ],
+    "copyright_year": 2021,
+    "images": 3,
+    "images_missing_alt": 2,
+    "words": 110,
+    "mentions_hours": false,
+    "mentions_prices": false
+  },
+  "score": 22,
+  "summary": "Northside Plumbing & Heating scores 22 out of 100. Follow-up and tracking is the strongest area at 50. The biggest leak is answering fast, which scores 0. No chat or WhatsApp. Visitors with a quick question just leave. Fixing that is where the quickest money is.",
+  "areas": [
+    {
+      "name": "Getting found",
+      "score": 0,
+      "checks": [
+        {
+          "ok": false,
+          "text": "Page title is 108 characters, so Google cuts it off at about 60"
+        },
+        {
+          "ok": false,
+          "text": "No meta description, so Google picks random text from the page"
+        },
+        {
+          "ok": false,
+          "text": "2 main headings, which confuses search engines"
+        },
+        {
+          "ok": false,
+          "text": "Not set up for phones, where most of your visitors are"
+        },
+        {
+          "ok": false,
+          "text": "Not secure: browsers warn visitors before they even see you"
+        },
+        {
+          "ok": false,
+          "text": "No reviews on the site. People check reviews before they call"
+        },
+        {
+          "ok": false,
+          "text": "Footer says 2021, so the site looks 5 years out of date"
+        }
+      ]
+    },
+    {
+      "name": "Turning visitors into enquiries",
+      "score": 40,
+      "checks": [
+        {
+          "ok": true,
+          "text": "Clear buttons like \u201cContact Us\u201d"
+        },
+        {
+          "ok": false,
+          "text": "No online booking. Every booking needs a call or message back"
+        },
+        {
+          "ok": true,
+          "text": "Phone number is on the page"
+        },
+        {
+          "ok": false,
+          "text": "Contact form has 9 fields. Every extra field loses people"
+        },
+        {
+          "ok": false,
+          "text": "No prices, so people message just to ask \u201chow much?\u201d"
+        }
+      ]
+    },
+    {
+      "name": "Answering fast",
+      "score": 0,
+      "checks": [
+        {
+          "ok": false,
+          "text": "No chat or WhatsApp. Visitors with a quick question just leave"
+        },
+        {
+          "ok": false,
+          "text": "Out of hours, there's no way to get an answer until you're back"
+        },
+        {
+          "ok": false,
+          "text": "Opening hours aren't shown"
+        }
+      ]
+    },
+    {
+      "name": "Follow-up and tracking",
+      "score": 50,
+      "checks": [
+        {
+          "ok": false,
+          "text": "No analytics, so you can't see what's working"
+        },
+        {
+          "ok": false,
+          "text": "No ad pixel, so visitors who leave can't be shown your ads again"
+        },
+        {
+          "ok": true,
+          "text": "Linked to Facebook"
+        },
+        {
+          "ok": true,
+          "text": "Captures contact details"
+        }
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "An AI assistant that answers every enquiry in seconds",
+      "why": "It replies on WhatsApp, Instagram and your website day and night, answers prices and questions, and books people in. Most jobs go to whoever replies first.",
+      "monthly_value": 3715.1400000000003
+    },
+    {
+      "title": "Online booking that fills your diary for you",
+      "why": "Customers pick a time themselves, get reminders, and you stop playing phone tennis.",
+      "monthly_value": 2814.5
+    },
+    {
+      "title": "Automatic follow-up on every quote and enquiry",
+      "why": "People who asked but didn't book get a friendly follow-up at the right time. Old leads get woken up. It's usually the cheapest jobs you'll ever get.",
+      "monthly_value": 2251.6
+    },
+    {
+      "title": "An AI receptionist for missed calls",
+      "why": "When you're on a job or with a client, calls are answered, booked or turned into a message. No more missed calls going to the next business on Google.",
+      "monthly_value": 1407.25
+    }
+  ],
+  "assumptions": {
+    "enquiries_per_week": 20,
+    "average_value": 650,
+    "unit": "jobs",
+    "industry": "trades"
+  }
+}

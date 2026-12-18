@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+reportlab>=4.0
+# optional: AI written summary
+anthropic>=0.40
+# tests
+pytest>=8
